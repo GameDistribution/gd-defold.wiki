@@ -63,7 +63,7 @@ Once you have the listener functions set up you can start showing ads. The GameD
 
 
 ### Showing a Rewarded ad
-Use [Rewarded Ads](https://blog.gamedistribution.com/rewarded-ads-are-here/) to give the user premium content, extra lives, in-game currency and so on. You show a Rewarded Ad like this:
+Use [Rewarded Ads](https://static.gamedistribution.com/rewarded-ads-are-here/) to give the user premium content, extra lives, in-game currency and so on. You show a Rewarded Ad like this:
 
 ```
 gdsdk.show_rewarded_ad()
