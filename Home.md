@@ -13,7 +13,7 @@ https://developer.gamedistribution.com/games
 
 When you have registered the game head to the Upload tab and copy the Game ID:
 
-![](https://static.gamedistribution.com/wiki//defold/gameid.png)
+![](https://static.gamedistribution.com/wiki/defold/gameid.png)
 
 
 ## Installation
@@ -23,11 +23,11 @@ You can integrate GameDistribution in both new games and in existing games. Plea
 ### Creating a new game
 If you are creating a new game it is recommended that you use the GameDistribution project template from the Defold editor Welcome screen. The GameDistribution template includes the [GameDistribution SDK extension](https://github.com/GameDistribution/gd-defold):
 
-![GameDistribution template](https://static.gamedistribution.com/wiki//defold/gamedistribution-template.png)
+![GameDistribution template](https://static.gamedistribution.com/wiki/defold/gamedistribution-template.png)
 
 Add your Game ID to the GameDistribution section of the **game.project** file:
 
-![Adding game id game.project](https://static.gamedistribution.com/wiki//defold/adding-gameid.png)
+![Adding game id game.project](https://static.gamedistribution.com/wiki/defold/adding-gameid.png)
 
 
 ### Configuring an existing game
